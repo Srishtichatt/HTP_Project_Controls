@@ -1,4 +1,12 @@
-# Dashboard Build Guide
+# HTP Project Controls Dashboards
+
+Project controls simulation for the **Hudson Tunnel Project (HTP)** / Gateway Program — schedule, cost (EVM), and risk reporting using PMIS data and NYC Open Data.
+
+**Documentation:** [SOP.md](SOP.md) — Standard Operating Procedure (SOP-PC-001) for data workflow, EVM rules, PMIS entry standards, and QA/QC before reporting.
+
+---
+
+## Dashboard Build Guide
 
 Use the exported `evm_dashboard_data.csv` and the PMIS workbook tabs to build three dashboards in **Tableau Public** or **Power BI Desktop**.
 
